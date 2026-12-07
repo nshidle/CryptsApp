@@ -1,6 +1,7 @@
 # CryptoApp: Cryptography Project Report
 
-December 9, 2026
+December 9, 2026  
+Yash Aggarwal and Nicholas Shidle
 
 ## 1. High-level description
 
