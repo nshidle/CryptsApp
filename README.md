@@ -1,6 +1,6 @@
 # CryptoApp: Cryptography Project Report
 
-October 28, 2026
+December 9, 2026
 
 ## 1. High-level description
 
@@ -26,7 +26,7 @@ We protect against an attacker who **reads or modifies the files on disk**: stol
 
 ## 2. Technical description: modules and main functionalities
 
-The code is split into eight modules, so that all cryptographic primitives sit in two files (`crypto_utils.py` and `pki.py`). The application logic only calls those.
+The code is split into nine modules (plus `demo.py`) so that symmetric primitives sit in `crypto_utils.py` and X.509/PKI operations sit in `pki.py`, while `accounts.py` handles user RSA key-pair/CSR generation and `messages.py` handles RSA-PSS signing and verification.
 
 | Module | Responsibility | Main functions |
 | --- | --- | --- |
