@@ -3,7 +3,7 @@
 December 9, 2026  
 Yash Aggarwal and Nicholas Shidle
 
-Cryptography Lab Group: 21, Teaching Group: 141, Course Code: 2627
+Lab Group: 21, Teaching Group: 141, Course Code: 2627
 
 ## 1. High-level description
 
